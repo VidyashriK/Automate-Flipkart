@@ -2,40 +2,40 @@
 <testng-results total="3" passed="2" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-11-04T17:38:37Z" name="Test Suite for Buildout" finished-at="2025-11-04T17:40:10Z" duration-ms="93036">
+  <suite started-at="2025-11-04T18:07:21Z" name="Test Suite for Buildout" finished-at="2025-11-04T18:08:47Z" duration-ms="86346">
     <groups>
     </groups>
-    <test started-at="2025-11-04T17:38:37Z" name="Test Cases for Buildout" finished-at="2025-11-04T17:40:10Z" duration-ms="93036">
+    <test started-at="2025-11-04T18:07:21Z" name="Test Cases for Buildout" finished-at="2025-11-04T18:08:47Z" duration-ms="86346">
       <class name="demo.TestCases">
-        <test-method is-config="true" signature="startBrowser()[pri:0, instance:demo.TestCases@5e01a982]" started-at="2025-11-04T23:08:37Z" name="startBrowser" finished-at="2025-11-04T23:08:42Z" duration-ms="4521" status="PASS">
+        <test-method is-config="true" signature="startBrowser()[pri:0, instance:demo.TestCases@5e01a982]" started-at="2025-11-04T23:37:21Z" name="startBrowser" finished-at="2025-11-04T23:37:25Z" duration-ms="4778" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- startBrowser -->
-        <test-method signature="testCase01()[pri:0, instance:demo.TestCases@5e01a982]" started-at="2025-11-04T23:08:42Z" name="testCase01" finished-at="2025-11-04T23:09:20Z" duration-ms="38611" status="PASS">
+        <test-method signature="testCase01()[pri:0, instance:demo.TestCases@5e01a982]" started-at="2025-11-04T23:37:25Z" name="testCase01" finished-at="2025-11-04T23:37:46Z" duration-ms="20950" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCase01 -->
-        <test-method signature="testCase02()[pri:0, instance:demo.TestCases@5e01a982]" started-at="2025-11-04T23:09:20Z" name="testCase02" finished-at="2025-11-04T23:09:45Z" duration-ms="25040" status="PASS">
+        <test-method signature="testCase02()[pri:0, instance:demo.TestCases@5e01a982]" started-at="2025-11-04T23:37:46Z" name="testCase02" finished-at="2025-11-04T23:38:08Z" duration-ms="22035" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCase02 -->
-        <test-method signature="testCase03()[pri:0, instance:demo.TestCases@5e01a982]" started-at="2025-11-04T23:09:45Z" name="testCase03" finished-at="2025-11-04T23:10:09Z" duration-ms="23976" status="FAIL">
+        <test-method signature="testCase03()[pri:0, instance:demo.TestCases@5e01a982]" started-at="2025-11-04T23:38:08Z" name="testCase03" finished-at="2025-11-04T23:38:46Z" duration-ms="37451" status="FAIL">
           <exception class="org.openqa.selenium.TimeoutException">
             <message>
-              <![CDATA[Expected condition failed: waiting for element to be clickable: By.xpath: //div[contains(text(),'4â˜… & above')] (tried for 10 second(s) with 500 milliseconds interval)
+              <![CDATA[Expected condition failed: waiting for element to be clickable: By.xpath: //div[@title='4â˜… & above'] (tried for 10 second(s) with 500 milliseconds interval)
 Build info: version: '4.21.0', revision: '79ed462ef4'
 System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.2'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.59, chrome: {chromedriverVersion: 142.0.7444.59 (4b8153ab58d3..., userDataDir: C:\Users\dell\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53134}, goog:processID: 16856, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53134/devtoo..., se:cdpVersion: 142.0.7444.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 7df6252753a453e20edf9853c523c1c8]]>
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.59, chrome: {chromedriverVersion: 142.0.7444.59 (4b8153ab58d3..., userDataDir: C:\Users\dell\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56339}, goog:processID: 8208, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56339/devtoo..., se:cdpVersion: 142.0.7444.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 07c8b46e5cc6faebbd363d98a89fb6eb]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //div[contains(text(),'4â˜… & above')] (tried for 10 second(s) with 500 milliseconds interval)
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //div[@title='4â˜… & above'] (tried for 10 second(s) with 500 milliseconds interval)
 Build info: version: '4.21.0', revision: '79ed462ef4'
 System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.2'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.59, chrome: {chromedriverVersion: 142.0.7444.59 (4b8153ab58d3..., userDataDir: C:\Users\dell\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53134}, goog:processID: 16856, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53134/devtoo..., se:cdpVersion: 142.0.7444.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 7df6252753a453e20edf9853c523c1c8
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.59, chrome: {chromedriverVersion: 142.0.7444.59 (4b8153ab58d3..., userDataDir: C:\Users\dell\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56339}, goog:processID: 8208, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56339/devtoo..., se:cdpVersion: 142.0.7444.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 07c8b46e5cc6faebbd363d98a89fb6eb
 	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
 	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
 	at demo.wrappers.Wrappers.clickElement(Wrappers.java:62)
@@ -88,7 +88,7 @@ Session ID: 7df6252753a453e20edf9853c523c1c8
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCase03 -->
-        <test-method is-config="true" signature="endTest()[pri:0, instance:demo.TestCases@5e01a982]" started-at="2025-11-04T23:10:09Z" name="endTest" finished-at="2025-11-04T23:10:10Z" duration-ms="862" status="PASS">
+        <test-method is-config="true" signature="endTest()[pri:0, instance:demo.TestCases@5e01a982]" started-at="2025-11-04T23:38:46Z" name="endTest" finished-at="2025-11-04T23:38:47Z" duration-ms="1122" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- endTest -->
