@@ -153,7 +153,7 @@ public class TestCases {
         w.sortBy("Popularity");
         Thread.sleep(3000);
 
-        List<WebElement> ratings = driver.findElements(By.cssSelector(".XQDdHH"));
+        List<WebElement> ratings = driver.findElements(By.cssSelector(".Y1HWO0"));
         int count = 0;
         for (WebElement rating : ratings) {
             double rate = w.extractNumeric(rating.getText());
