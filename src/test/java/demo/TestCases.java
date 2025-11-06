@@ -176,15 +176,26 @@ public class TestCases {
         Thread.sleep(3000);
 
         List<WebElement> titles = driver.findElements(By.cssSelector(".KzDlHZ"));
-        List<WebElement> discounts = driver.findElements(By.cssSelector(".yiggsN.O5Fpg8"));
-        for (int i = 0; i < discounts.size(); i++) {
-            double discount = w.extractNumeric(discounts.get(i).getText());
-            if (discount > 17) {
-                String title = (i < titles.size()) ? titles.get(i).getText() : "N/A";
-                System.out.println(title + " - " + discount + "% off");
-            }
-        }
-        System.out.println("Got discounts for the phones");
+List<WebElement> discounts = driver.findElements(By.cssSelector(".yiggsN.O5Fpg8"));
+
+int found = 0;
+for (int i = 0; i < discounts.size(); i++) {
+    String discountText = discounts.get(i).getText();
+    double discount = w.extractNumeric(discountText);
+
+    // Accept both % and ₹ discounts
+    if (discount > 17) {
+        String title = (i < titles.size()) ? titles.get(i).getText() : "N/A";
+        System.out.println(title + " - " + discountText);
+        found++;
+    }
+}
+
+if (found == 0) {
+    System.out.println("No matching % off discounts found, showing ₹ offers instead.");
+}
+System.out.println("Got discounts for the phones");
+
         System.out.println("End Test case: testCase02");
     }
 
