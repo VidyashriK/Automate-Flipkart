@@ -58,11 +58,11 @@ public class Wrappers {
 
     // Wrapper to click element using locator
     public void clickElement(By locator) {
-        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-        WebElement ratingFilter = wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//div[@title='4★ & above']")));
-        ratingFilter.click();
+    WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(15));
+    WebElement element = wait.until(ExpectedConditions.elementToBeClickable(locator));
+    element.click();
+}
 
-    }
 
     // Wrapper to get all text elements using locator
     public List<String> getTexts(By locator) {
