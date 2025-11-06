@@ -145,6 +145,7 @@ public class TestCases {
     @Test
     public void testCase01() throws InterruptedException {
         System.out.println("Test Case 1 - Look for high rated Washing Machines");
+        System.out.println("Navigated to the flipkart");
         w.openWebsite("https://www.flipkart.com/");
         System.out.println("Typed Washing Machine into search box");
         w.searchItem("Washing Machine");
