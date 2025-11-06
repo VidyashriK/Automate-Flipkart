@@ -175,8 +175,8 @@ public class TestCases {
         w.searchItem("iPhone");
         Thread.sleep(3000);
 
-        List<WebElement> titles = driver.findElements(By.cssSelector("._4rR01T, .s1Q9rs"));
-        List<WebElement> discounts = driver.findElements(By.xpath("//div[contains(text(), '% off')]"));
+        List<WebElement> titles = driver.findElements(By.cssSelector(".KzDlHZ"));
+        List<WebElement> discounts = driver.findElements(By.cssSelector(".yiggsN.O5Fpg8"));
         for (int i = 0; i < discounts.size(); i++) {
             double discount = w.extractNumeric(discounts.get(i).getText());
             if (discount > 17) {
