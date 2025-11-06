@@ -144,6 +144,7 @@ public class TestCases {
     // Test Case 1
     @Test
     public void testCase01() throws InterruptedException {
+        System.out.println("Start Test case: testCase01");
         System.out.println("Test Case 1 - Look for high rated Washing Machines");
         System.out.println("Navigated to the flipkart");
         w.openWebsite("https://www.flipkart.com/");
@@ -161,11 +162,13 @@ public class TestCases {
             }
         }
         System.out.println("Got 4 star and lower rated products");
+        System.out.println("End Test case: testCase01");
     }
 
     // Test Case 2
     @Test
     public void testCase02() throws InterruptedException {
+        System.out.println("Start Test case: testCase02");
         System.out.println("Test Case 2 - Look for phones with certain discount");
         w.openWebsite("https://www.flipkart.com/");
         System.out.println("Typed iPhone into search box");
@@ -182,11 +185,13 @@ public class TestCases {
             }
         }
         System.out.println("Got discounts for the phones");
+        System.out.println("End Test case: testCase02");
     }
 
     // Test Case 3
     @Test
     public void testCase03() throws InterruptedException {
+        System.out.println("Start Test case: testCase03");
         System.out.println("Test Case 3 - Look for coffee mugs with certain discount");
         w.openWebsite("https://www.flipkart.com/");
         System.out.println("Typed Coffee Mug into search box");
@@ -206,6 +211,7 @@ public class TestCases {
             System.out.println((i + 1) + ". " + title + " | Image: " + imageUrl);
         }
         System.out.println("Got review cound for the coffee mugs");
+        System.out.println("End Test case: testCase03");
     }
 
     @BeforeTest
