@@ -176,25 +176,34 @@ public class TestCases {
         Thread.sleep(3000);
 
         List<WebElement> titles = driver.findElements(By.cssSelector(".KzDlHZ"));
-List<WebElement> discounts = driver.findElements(By.cssSelector(".yiggsN.O5Fpg8"));
+// Try both selectors
+List<WebElement> rupeeDiscounts = driver.findElements(By.xpath("//div[contains(text(), 'Off on Exchange')]"));
+List<WebElement> percentDiscounts = driver.findElements(By.xpath("//div[contains(text(), '% off')]"));
 
 int found = 0;
-for (int i = 0; i < discounts.size(); i++) {
-    String discountText = discounts.get(i).getText();
-    double discount = w.extractNumeric(discountText);
 
-    // Accept both % and ₹ discounts
-    if (discount > 17) {
-        String title = (i < titles.size()) ? titles.get(i).getText() : "N/A";
-        System.out.println(title + " - " + discountText);
-        found++;
-    }
+// Print rupee discounts (exchange offers)
+for (int i = 0; i < rupeeDiscounts.size(); i++) {
+    String discountText = rupeeDiscounts.get(i).getText();
+    String title = (i < titles.size()) ? titles.get(i).getText() : "N/A";
+    System.out.println(title + " - " + discountText);
+    found++;
+}
+
+// Print percent discounts if found
+for (int i = 0; i < percentDiscounts.size(); i++) {
+    String discountText = percentDiscounts.get(i).getText();
+    String title = (i < titles.size()) ? titles.get(i).getText() : "N/A";
+    System.out.println(title + " - " + discountText);
+    found++;
 }
 
 if (found == 0) {
-    System.out.println("No matching % off discounts found.");
+    System.out.println("Violation: No discounts found for listed products!");
 }
+
 System.out.println("Fetched discounts for the phones");
+
 
 
         System.out.println("End Test case: testCase02");
