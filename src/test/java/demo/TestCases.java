@@ -176,22 +176,12 @@ public class TestCases {
         Thread.sleep(3000);
 
         List<WebElement> titles = driver.findElements(By.cssSelector(".KzDlHZ"));
-
-// Fetch offers which include any numeric discount details
-List<WebElement> rupeeDiscounts = driver.findElements(By.xpath("//div[contains(text(), 'Off on Exchange')]"));
-List<WebElement> percentDiscounts = driver.findElements(By.xpath("//div[contains(text(), '% off')]"));
+List<WebElement> discounts = driver.findElements(By.cssSelector(".yiggsN.O5Fpg8"));
 
 int found = 0;
-
-// Helper method: attempts to extract numeric value from discount text
-// Assume w.extractNumeric(String text) exists and can parse numbers ignoring symbols
-
-// Process rupee discounts with numeric values
-for (int i = 0; i < rupeeDiscounts.size(); i++) {
-    String discountText = rupeeDiscounts.get(i).getText();
+for (int i = 0; i < discounts.size(); i++) {
+    String discountText = discounts.get(i).getText();
     double discountValue = w.extractNumeric(discountText);
-
-    // Print only if numeric discount exists (more than zero)
     if (discountValue > 0) {
         String title = (i < titles.size()) ? titles.get(i).getText() : "N/A";
         System.out.println(title + " - " + discountText);
@@ -199,25 +189,10 @@ for (int i = 0; i < rupeeDiscounts.size(); i++) {
     }
 }
 
-// Process percent discounts similarly
-for (int i = 0; i < percentDiscounts.size(); i++) {
-    String discountText = percentDiscounts.get(i).getText();
-    double discountValue = w.extractNumeric(discountText);
-
-    if (discountValue > 0) {
-        String title = (i < titles.size()) ? titles.get(i).getText() : "N/A";
-        System.out.println(title + " - " + discountText);
-        found++;
-    }
-}
-
-// Violation: if no numeric discount found at all, print or fail test
 if (found == 0) {
     System.out.println("Violation: No numeric discounts found for listed products!");
 }
-
-System.out.println("Fetched discounts for the phones");
-
+        System.out.println("Got discounts for the phones");
         System.out.println("End Test case: testCase02");
     }
 
