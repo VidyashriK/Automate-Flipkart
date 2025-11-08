@@ -192,9 +192,10 @@ for (int i = 0; i < discounts.size(); i++) {
 }
 
 if (found == 0) {
-    System.out.println("No matching % off discounts found, showing ₹ offers instead.");
+    System.out.println("No matching % off discounts found.");
 }
-System.out.println("Got discounts for the phones");
+System.out.println("Fetched discounts for the phones");
+
 
         System.out.println("End Test case: testCase02");
     }
