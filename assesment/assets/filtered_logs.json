@@ -5,416 +5,320 @@
             "RESPONSE": null
         },
         {
-            "COMMAND": "[1762619742.048][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND InitSession {\n   \"capabilities\": {\n      \"firstMatch\": [ {\n         \"browserName\": \"chrome\",\n         \"goog:chromeOptions\": {\n            \"args\": [ \"--remote-allow-origins=*\" ],\n            \"binary\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\n            \"extensions\": [  ]\n         },\n         \"goog:loggingPrefs\": {\n            \"browser\": \"ALL\",\n            \"driver\": \"ALL\"\n         }\n      } ]\n   }\n}\n",
-            "RESPONSE": "[1762619743.173][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE InitSession {\n   \"capabilities\": {\n      \"acceptInsecureCerts\": false,\n      \"browserName\": \"chrome\",\n      \"browserVersion\": \"142.0.7444.59\",\n      \"chrome\": {\n         \"chromedriverVersion\": \"142.0.7444.61 (9884f628acbc5ba8787e2c95a8923a30cf127fd8-refs/branch-heads/7444_52@{#6})\",\n         \"userDataDir\": \"C:\\\\Users\\\\dell\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir15728_911835050\"\n      },\n      \"fedcm:accounts\": true,\n      \"goog:chromeOptions\": {\n         \"debuggerAddress\": \"localhost:62498\"\n      },\n      \"goog:processID\": 18712,\n      \"networkConnectionEnabled\": false,\n      \"pageLoadStrategy\": \"normal\",\n      \"platformName\": \"windows\",\n      \"proxy\": {\n      },\n      \"setWindowRect\": true,\n      \"strictFileInteractability\": false,\n      \"timeouts\": {\n         \"implicit\": 0,\n         \"pageLoad\": 300000,\n         \"script\": 30000\n      },\n      \"unhandledPromptBehavior\": \"dismiss and notify\",\n      \"webauthn:extension:credBlob\": true,\n      \"webauthn:extension:largeBlob\": true,\n      \"webauthn:extension:minPinLength\": true,\n      \"webauthn:extension:prf\": true,\n      \"~~~\": \"...\"\n   },\n   \"sessionId\": \"55566bee602a4007989e6e903e8065fb\"\n}\n"
+            "COMMAND": "[1762620626.530][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND InitSession {\n   \"capabilities\": {\n      \"firstMatch\": [ {\n         \"browserName\": \"chrome\",\n         \"goog:chromeOptions\": {\n            \"args\": [ \"--remote-allow-origins=*\" ],\n            \"binary\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\n            \"extensions\": [  ]\n         },\n         \"goog:loggingPrefs\": {\n            \"browser\": \"ALL\",\n            \"driver\": \"ALL\"\n         }\n      } ]\n   }\n}\n",
+            "RESPONSE": "[1762620627.670][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE InitSession {\n   \"capabilities\": {\n      \"acceptInsecureCerts\": false,\n      \"browserName\": \"chrome\",\n      \"browserVersion\": \"142.0.7444.59\",\n      \"chrome\": {\n         \"chromedriverVersion\": \"142.0.7444.61 (9884f628acbc5ba8787e2c95a8923a30cf127fd8-refs/branch-heads/7444_52@{#6})\",\n         \"userDataDir\": \"C:\\\\Users\\\\dell\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir1264_2060330254\"\n      },\n      \"fedcm:accounts\": true,\n      \"goog:chromeOptions\": {\n         \"debuggerAddress\": \"localhost:61534\"\n      },\n      \"goog:processID\": 18896,\n      \"networkConnectionEnabled\": false,\n      \"pageLoadStrategy\": \"normal\",\n      \"platformName\": \"windows\",\n      \"proxy\": {\n      },\n      \"setWindowRect\": true,\n      \"strictFileInteractability\": false,\n      \"timeouts\": {\n         \"implicit\": 0,\n         \"pageLoad\": 300000,\n         \"script\": 30000\n      },\n      \"unhandledPromptBehavior\": \"dismiss and notify\",\n      \"webauthn:extension:credBlob\": true,\n      \"webauthn:extension:largeBlob\": true,\n      \"webauthn:extension:minPinLength\": true,\n      \"webauthn:extension:prf\": true,\n      \"~~~\": \"...\"\n   },\n   \"sessionId\": \"9ca5982ab43ee238acf14eafcd617366\"\n}\n"
         },
         {
-            "COMMAND": "[1762619743.412][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND MaximizeWindow {\n}\n",
-            "RESPONSE": "[1762619743.444][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE MaximizeWindow {\n   \"height\": 832,\n   \"width\": 1552,\n   \"x\": -8,\n   \"y\": -8\n}\n"
+            "COMMAND": "[1762620627.938][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND MaximizeWindow {\n}\n",
+            "RESPONSE": "[1762620627.970][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE MaximizeWindow {\n   \"height\": 832,\n   \"width\": 1552,\n   \"x\": -8,\n   \"y\": -8\n}\n"
         },
         {
-            "COMMAND": "[1762619743.491][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com/\"\n}\n",
-            "RESPONSE": "[1762619755.723][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE Navigate\n"
+            "COMMAND": "[1762620627.989][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com/\"\n}\n",
+            "RESPONSE": "[1762620662.826][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE Navigate\n"
         },
         {
-            "COMMAND": "[1762619755.747][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
-            "RESPONSE": "[1762619755.836][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.466EFF48CB07482895DCD8F38FB18874.e.100\"\n}\n"
+            "COMMAND": "[1762620662.847][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1762620662.994][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.9118C6385101B853BE858C0909F8C577.e.100\"\n}\n"
         },
         {
-            "COMMAND": "[1762619755.882][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND ClearElement {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.466EFF48CB07482895DCD8F38FB18874.e.100\"\n}\n",
-            "RESPONSE": "[1762619755.959][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE ClearElement\n"
+            "COMMAND": "[1762620663.061][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND ClearElement {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.9118C6385101B853BE858C0909F8C577.e.100\"\n}\n",
+            "RESPONSE": "[1762620663.123][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE ClearElement\n"
         },
         {
-            "COMMAND": "[1762619755.967][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND TypeElement {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.466EFF48CB07482895DCD8F38FB18874.e.100\",\n   \"text\": \"Washing Machine\",\n   \"value\": [ \"W\", \"a\", \"s\", \"h\", \"i\", \"n\", \"g\", \" \", \"M\", \"a\", \"c\", \"h\", \"i\", \"n\", \"e\" ]\n}\n",
-            "RESPONSE": "[1762619756.182][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE TypeElement\n"
+            "COMMAND": "[1762620663.132][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND TypeElement {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.9118C6385101B853BE858C0909F8C577.e.100\",\n   \"text\": \"Washing Machine\",\n   \"value\": [ \"W\", \"a\", \"s\", \"h\", \"i\", \"n\", \"g\", \" \", \"M\", \"a\", \"c\", \"h\", \"i\", \"n\", \"e\" ]\n}\n",
+            "RESPONSE": "[1762620663.312][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1762619756.191][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND TypeElement {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.466EFF48CB07482895DCD8F38FB18874.e.100\",\n   \"text\": \"\u00ee\u20ac\u2021\",\n   \"value\": [ \"\u00ee\u20ac\u2021\" ]\n}\n",
-            "RESPONSE": "[1762619761.611][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE TypeElement\n"
+            "COMMAND": "[1762620663.324][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND TypeElement {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.9118C6385101B853BE858C0909F8C577.e.100\",\n   \"text\": \"\u00ee\u20ac\u2021\",\n   \"value\": [ \"\u00ee\u20ac\u2021\" ]\n}\n",
+            "RESPONSE": "[1762620668.466][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1762619763.625][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[text()='Sort By']\"\n}\n",
-            "RESPONSE": "[1762619763.647][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.279\"\n}\n"
+            "COMMAND": "[1762620670.481][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//span[text()='Sort By']\"\n}\n",
+            "RESPONSE": "[1762620670.511][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.293\"\n}\n"
         },
         {
-            "COMMAND": "[1762619763.668][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'zg-M3Z') and text()='Popularity']\"\n}\n",
-            "RESPONSE": "[1762619763.687][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.280\"\n}\n"
+            "COMMAND": "[1762620670.531][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND FindElement {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(@class,'zg-M3Z') and text()='Popularity']\"\n}\n",
+            "RESPONSE": "[1762620670.544][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.294\"\n}\n"
         },
         {
-            "COMMAND": "[1762619763.710][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND IsElementEnabled {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.280\"\n}\n",
-            "RESPONSE": "[1762619763.723][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE IsElementEnabled true\n"
+            "COMMAND": "[1762620670.563][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND IsElementEnabled {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.294\"\n}\n",
+            "RESPONSE": "[1762620670.570][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE IsElementEnabled true\n"
         },
         {
-            "COMMAND": "[1762619763.727][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND ClickElement {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.280\"\n}\n",
-            "RESPONSE": "[1762619763.945][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE ClickElement\n"
+            "COMMAND": "[1762620670.575][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND ClickElement {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.294\"\n}\n",
+            "RESPONSE": "[1762620670.697][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE ClickElement\n"
         },
         {
-            "COMMAND": "[1762619766.969][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND FindElements {\n   \"using\": \"css selector\",\n   \"value\": \".Y1HWO0\"\n}\n",
-            "RESPONSE": "[1762619766.993][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.282\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.283\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.284\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.285\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.286\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.287\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.288\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.289\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.290\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.291\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.292\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.293\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.294\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.295\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.296\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.297\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.298\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.299\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.300\"\n}, \"...\" ]\n"
+            "COMMAND": "[1762620673.719][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND FindElements {\n   \"using\": \"css selector\",\n   \"value\": \".Y1HWO0\"\n}\n",
+            "RESPONSE": "[1762620673.752][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.296\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.297\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.298\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.299\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.300\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.301\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.302\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.303\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.304\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.305\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.306\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.307\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.308\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.309\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.310\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.311\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.312\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.313\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.314\"\n}, \"...\" ]\n"
         },
         {
-            "COMMAND": "[1762619767.001][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.282\"\n}\n",
-            "RESPONSE": "[1762619767.024][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.3\"\n"
+            "COMMAND": "[1762620673.758][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.296\"\n}\n",
+            "RESPONSE": "[1762620673.778][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.3\"\n"
         },
         {
-            "COMMAND": "[1762619767.028][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.283\"\n}\n",
-            "RESPONSE": "[1762619767.045][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.2\"\n"
+            "COMMAND": "[1762620673.785][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.297\"\n}\n",
+            "RESPONSE": "[1762620673.795][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.2\"\n"
         },
         {
-            "COMMAND": "[1762619767.049][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.284\"\n}\n",
-            "RESPONSE": "[1762619767.068][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.3\"\n"
+            "COMMAND": "[1762620673.799][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.298\"\n}\n",
+            "RESPONSE": "[1762620673.808][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.3\"\n"
         },
         {
-            "COMMAND": "[1762619767.072][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.285\"\n}\n",
-            "RESPONSE": "[1762619767.087][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.3\"\n"
+            "COMMAND": "[1762620673.812][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.299\"\n}\n",
+            "RESPONSE": "[1762620673.820][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.3\"\n"
         },
         {
-            "COMMAND": "[1762619767.092][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.286\"\n}\n",
-            "RESPONSE": "[1762619767.116][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.3\"\n"
+            "COMMAND": "[1762620673.824][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.300\"\n}\n",
+            "RESPONSE": "[1762620673.833][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.3\"\n"
         },
         {
-            "COMMAND": "[1762619767.124][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.287\"\n}\n",
-            "RESPONSE": "[1762619767.139][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.4\"\n"
+            "COMMAND": "[1762620673.836][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.301\"\n}\n",
+            "RESPONSE": "[1762620673.846][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.4\"\n"
         },
         {
-            "COMMAND": "[1762619767.143][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.288\"\n}\n",
-            "RESPONSE": "[1762619767.155][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.4\"\n"
+            "COMMAND": "[1762620673.850][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.302\"\n}\n",
+            "RESPONSE": "[1762620673.859][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.4\"\n"
         },
         {
-            "COMMAND": "[1762619767.159][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.289\"\n}\n",
-            "RESPONSE": "[1762619767.178][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.3\"\n"
+            "COMMAND": "[1762620673.863][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.303\"\n}\n",
+            "RESPONSE": "[1762620673.873][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.3\"\n"
         },
         {
-            "COMMAND": "[1762619767.182][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.290\"\n}\n",
-            "RESPONSE": "[1762619767.195][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.1\"\n"
+            "COMMAND": "[1762620673.877][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.304\"\n}\n",
+            "RESPONSE": "[1762620673.884][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.1\"\n"
         },
         {
-            "COMMAND": "[1762619767.199][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.291\"\n}\n",
-            "RESPONSE": "[1762619767.215][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.1\"\n"
+            "COMMAND": "[1762620673.888][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.305\"\n}\n",
+            "RESPONSE": "[1762620673.897][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.1\"\n"
         },
         {
-            "COMMAND": "[1762619767.218][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.292\"\n}\n",
-            "RESPONSE": "[1762619767.234][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.4\"\n"
+            "COMMAND": "[1762620673.900][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.306\"\n}\n",
+            "RESPONSE": "[1762620673.909][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.4\"\n"
         },
         {
-            "COMMAND": "[1762619767.241][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.293\"\n}\n",
-            "RESPONSE": "[1762619767.254][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.4\"\n"
+            "COMMAND": "[1762620673.913][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.307\"\n}\n",
+            "RESPONSE": "[1762620673.922][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.4\"\n"
         },
         {
-            "COMMAND": "[1762619767.258][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.294\"\n}\n",
-            "RESPONSE": "[1762619767.270][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.3\"\n"
+            "COMMAND": "[1762620673.925][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.308\"\n}\n",
+            "RESPONSE": "[1762620673.934][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.3\"\n"
         },
         {
-            "COMMAND": "[1762619767.274][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.295\"\n}\n",
-            "RESPONSE": "[1762619767.289][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.3\"\n"
+            "COMMAND": "[1762620673.938][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.309\"\n}\n",
+            "RESPONSE": "[1762620673.946][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.3\"\n"
         },
         {
-            "COMMAND": "[1762619767.293][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.296\"\n}\n",
-            "RESPONSE": "[1762619767.308][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.4\"\n"
+            "COMMAND": "[1762620673.950][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.310\"\n}\n",
+            "RESPONSE": "[1762620673.959][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.4\"\n"
         },
         {
-            "COMMAND": "[1762619767.312][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.297\"\n}\n",
-            "RESPONSE": "[1762619767.325][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.4\"\n"
+            "COMMAND": "[1762620673.963][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.311\"\n}\n",
+            "RESPONSE": "[1762620673.972][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.4\"\n"
         },
         {
-            "COMMAND": "[1762619767.329][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.298\"\n}\n",
-            "RESPONSE": "[1762619767.341][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.1\"\n"
+            "COMMAND": "[1762620673.976][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.312\"\n}\n",
+            "RESPONSE": "[1762620673.985][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.1\"\n"
         },
         {
-            "COMMAND": "[1762619767.344][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.299\"\n}\n",
-            "RESPONSE": "[1762619767.357][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.3\"\n"
+            "COMMAND": "[1762620673.988][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.313\"\n}\n",
+            "RESPONSE": "[1762620673.998][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.3\"\n"
         },
         {
-            "COMMAND": "[1762619767.361][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.300\"\n}\n",
-            "RESPONSE": "[1762619767.375][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.4\"\n"
+            "COMMAND": "[1762620674.001][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.314\"\n}\n",
+            "RESPONSE": "[1762620674.010][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.4\"\n"
         },
         {
-            "COMMAND": "[1762619767.381][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.301\"\n}\n",
-            "RESPONSE": "[1762619767.393][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.5\"\n"
+            "COMMAND": "[1762620674.014][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.315\"\n}\n",
+            "RESPONSE": "[1762620674.023][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.5\"\n"
         },
         {
-            "COMMAND": "[1762619767.397][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.302\"\n}\n",
-            "RESPONSE": "[1762619767.412][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4\"\n"
+            "COMMAND": "[1762620674.027][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.316\"\n}\n",
+            "RESPONSE": "[1762620674.037][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4\"\n"
         },
         {
-            "COMMAND": "[1762619767.417][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.303\"\n}\n",
-            "RESPONSE": "[1762619767.429][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.3\"\n"
+            "COMMAND": "[1762620674.040][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.317\"\n}\n",
+            "RESPONSE": "[1762620674.049][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.3\"\n"
         },
         {
-            "COMMAND": "[1762619767.436][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.304\"\n}\n",
-            "RESPONSE": "[1762619767.447][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.2\"\n"
+            "COMMAND": "[1762620674.056][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.318\"\n}\n",
+            "RESPONSE": "[1762620674.065][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.2\"\n"
         },
         {
-            "COMMAND": "[1762619767.452][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.3097172C4A3181E9A07291D01ED44101.e.305\"\n}\n",
-            "RESPONSE": "[1762619767.465][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"4.1\"\n"
+            "COMMAND": "[1762620674.068][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53C9AC5411102A12F69FF22435D84872.e.319\"\n}\n",
+            "RESPONSE": "[1762620674.078][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \"4.1\"\n"
         },
         {
-            "COMMAND": "[1762619767.470][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com/\"\n}\n",
-            "RESPONSE": "[1762619774.160][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE Navigate\n"
+            "COMMAND": "[1762620674.082][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com/\"\n}\n",
+            "RESPONSE": "[1762620677.791][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE Navigate\n"
         },
         {
-            "COMMAND": "[1762619774.173][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
-            "RESPONSE": "[1762619774.472][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.EBA31853887C1008E43C698FC0B39835.e.339\"\n}\n"
+            "COMMAND": "[1762620677.798][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1762620677.820][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53EEBF9F1A42F0884E6CEEA3646DB40F.e.355\"\n}\n"
         },
         {
-            "COMMAND": "[1762619774.955][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND ClearElement {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.EBA31853887C1008E43C698FC0B39835.e.339\"\n}\n",
-            "RESPONSE": "[1762619775.585][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE ClearElement\n"
+            "COMMAND": "[1762620677.842][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND ClearElement {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53EEBF9F1A42F0884E6CEEA3646DB40F.e.355\"\n}\n",
+            "RESPONSE": "[1762620677.899][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE ClearElement\n"
         },
         {
-            "COMMAND": "[1762619775.604][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND TypeElement {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.EBA31853887C1008E43C698FC0B39835.e.339\",\n   \"text\": \"iPhone\",\n   \"value\": [ \"i\", \"P\", \"h\", \"o\", \"n\", \"e\" ]\n}\n",
-            "RESPONSE": "[1762619776.042][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE TypeElement\n"
+            "COMMAND": "[1762620677.906][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND TypeElement {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53EEBF9F1A42F0884E6CEEA3646DB40F.e.355\",\n   \"text\": \"iPhone\",\n   \"value\": [ \"i\", \"P\", \"h\", \"o\", \"n\", \"e\" ]\n}\n",
+            "RESPONSE": "[1762620678.001][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1762619776.050][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND TypeElement {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.EBA31853887C1008E43C698FC0B39835.e.339\",\n   \"text\": \"\u00ee\u20ac\u2021\",\n   \"value\": [ \"\u00ee\u20ac\u2021\" ]\n}\n",
-            "RESPONSE": "[1762619781.243][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE TypeElement\n"
+            "COMMAND": "[1762620678.005][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND TypeElement {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.53EEBF9F1A42F0884E6CEEA3646DB40F.e.355\",\n   \"text\": \"\u00ee\u20ac\u2021\",\n   \"value\": [ \"\u00ee\u20ac\u2021\" ]\n}\n",
+            "RESPONSE": "[1762620681.635][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1762619786.258][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND FindElements {\n   \"using\": \"css selector\",\n   \"value\": \".KzDlHZ\"\n}\n",
-            "RESPONSE": "[1762619786.279][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.535\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.536\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.537\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.538\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.539\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.540\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.541\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.542\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.543\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.544\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.545\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.546\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.547\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.548\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.549\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.550\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.551\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.552\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.553\"\n}, \"...\" ]\n"
+            "COMMAND": "[1762620686.651][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND FindElements {\n   \"using\": \"css selector\",\n   \"value\": \".KzDlHZ\"\n}\n",
+            "RESPONSE": "[1762620686.673][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.554\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.555\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.556\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.557\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.558\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.559\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.560\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.561\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.562\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.563\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.564\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.565\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.566\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.567\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.568\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.569\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.570\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.571\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.572\"\n}, \"...\" ]\n"
         },
         {
-            "COMMAND": "[1762619786.289][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(), 'Off on Exchange')]\"\n}\n",
-            "RESPONSE": "[1762619786.318][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.559\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.560\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.561\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.562\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.563\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.564\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.565\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.566\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.567\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.568\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.569\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.570\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.571\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.572\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.573\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.574\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.575\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.576\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.577\"\n}, \"...\" ]\n"
+            "COMMAND": "[1762620686.683][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(), 'Off on Exchange')]\"\n}\n",
+            "RESPONSE": "[1762620686.703][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.578\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.579\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.580\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.581\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.582\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.583\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.584\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.585\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.586\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.587\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.588\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.589\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.590\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.591\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.592\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.593\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.594\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.595\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.596\"\n}, \"...\" ]\n"
         },
         {
-            "COMMAND": "[1762619786.325][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(), '% off')]\"\n}\n",
-            "RESPONSE": "[1762619786.347][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE FindElements [  ]\n"
+            "COMMAND": "[1762620686.708][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//div[contains(text(), '% off')]\"\n}\n",
+            "RESPONSE": "[1762620686.723][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE FindElements [  ]\n"
         },
         {
-            "COMMAND": "[1762619786.355][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.559\"\n}\n",
-            "RESPONSE": "[1762619786.368][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
+            "COMMAND": "[1762620686.727][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.578\"\n}\n",
+            "RESPONSE": "[1762620686.737][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.373][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.535\"\n}\n",
-            "RESPONSE": "[1762619786.388][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 (Black, 128 GB)\"\n"
+            "COMMAND": "[1762620686.741][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.579\"\n}\n",
+            "RESPONSE": "[1762620686.750][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.393][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.560\"\n}\n",
-            "RESPONSE": "[1762619786.407][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
+            "COMMAND": "[1762620686.754][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.580\"\n}\n",
+            "RESPONSE": "[1762620686.763][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.413][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.536\"\n}\n",
-            "RESPONSE": "[1762619786.425][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 14 (Starlight, 128 GB)\"\n"
+            "COMMAND": "[1762620686.766][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.581\"\n}\n",
+            "RESPONSE": "[1762620686.775][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.430][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.561\"\n}\n",
-            "RESPONSE": "[1762619786.443][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
+            "COMMAND": "[1762620686.778][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.582\"\n}\n",
+            "RESPONSE": "[1762620686.786][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.448][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.537\"\n}\n",
-            "RESPONSE": "[1762619786.473][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 14 (Blue, 128 GB)\"\n"
+            "COMMAND": "[1762620686.790][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.583\"\n}\n",
+            "RESPONSE": "[1762620686.799][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.479][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.562\"\n}\n",
-            "RESPONSE": "[1762619786.492][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
+            "COMMAND": "[1762620686.803][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.584\"\n}\n",
+            "RESPONSE": "[1762620686.832][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.498][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.538\"\n}\n",
-            "RESPONSE": "[1762619786.511][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 Pro (White Titanium, 256 GB)\"\n"
+            "COMMAND": "[1762620686.836][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.585\"\n}\n",
+            "RESPONSE": "[1762620686.847][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.522][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.563\"\n}\n",
-            "RESPONSE": "[1762619786.532][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
+            "COMMAND": "[1762620686.851][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.586\"\n}\n",
+            "RESPONSE": "[1762620686.860][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.539][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.539\"\n}\n",
-            "RESPONSE": "[1762619786.549][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 (Black, 256 GB)\"\n"
+            "COMMAND": "[1762620686.864][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.587\"\n}\n",
+            "RESPONSE": "[1762620686.873][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.556][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.564\"\n}\n",
-            "RESPONSE": "[1762619786.570][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
+            "COMMAND": "[1762620686.876][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.588\"\n}\n",
+            "RESPONSE": "[1762620686.890][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.575][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.540\"\n}\n",
-            "RESPONSE": "[1762619786.588][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 (Teal, 256 GB)\"\n"
+            "COMMAND": "[1762620686.894][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.589\"\n}\n",
+            "RESPONSE": "[1762620686.902][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.594][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.565\"\n}\n",
-            "RESPONSE": "[1762619786.608][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
+            "COMMAND": "[1762620686.906][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.590\"\n}\n",
+            "RESPONSE": "[1762620686.914][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.620][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.541\"\n}\n",
-            "RESPONSE": "[1762619786.632][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 Pro (Natural Titanium, 128 GB)\"\n"
+            "COMMAND": "[1762620686.918][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.591\"\n}\n",
+            "RESPONSE": "[1762620686.928][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.641][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.566\"\n}\n",
-            "RESPONSE": "[1762619786.655][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
+            "COMMAND": "[1762620686.932][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.592\"\n}\n",
+            "RESPONSE": "[1762620686.939][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.659][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.542\"\n}\n",
-            "RESPONSE": "[1762619786.668][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 (Pink, 128 GB)\"\n"
+            "COMMAND": "[1762620686.943][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.593\"\n}\n",
+            "RESPONSE": "[1762620686.952][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.674][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.567\"\n}\n",
-            "RESPONSE": "[1762619786.686][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
+            "COMMAND": "[1762620686.955][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.594\"\n}\n",
+            "RESPONSE": "[1762620686.963][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.691][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.543\"\n}\n",
-            "RESPONSE": "[1762619786.703][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 Pro (Black Titanium, 256 GB)\"\n"
+            "COMMAND": "[1762620686.967][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.595\"\n}\n",
+            "RESPONSE": "[1762620686.976][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.708][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.568\"\n}\n",
-            "RESPONSE": "[1762619786.721][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
+            "COMMAND": "[1762620686.979][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.596\"\n}\n",
+            "RESPONSE": "[1762620686.988][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.726][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.544\"\n}\n",
-            "RESPONSE": "[1762619786.738][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 (White, 256 GB)\"\n"
+            "COMMAND": "[1762620686.991][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.597\"\n}\n",
+            "RESPONSE": "[1762620687.000][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.743][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.569\"\n}\n",
-            "RESPONSE": "[1762619786.753][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
+            "COMMAND": "[1762620687.004][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.598\"\n}\n",
+            "RESPONSE": "[1762620687.013][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.759][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.545\"\n}\n",
-            "RESPONSE": "[1762619786.771][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 14 (Midnight, 128 GB)\"\n"
+            "COMMAND": "[1762620687.017][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.599\"\n}\n",
+            "RESPONSE": "[1762620687.025][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.777][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.570\"\n}\n",
-            "RESPONSE": "[1762619786.789][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
+            "COMMAND": "[1762620687.029][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.600\"\n}\n",
+            "RESPONSE": "[1762620687.037][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.795][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.546\"\n}\n",
-            "RESPONSE": "[1762619786.805][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 13 (Starlight, 128 GB)\"\n"
+            "COMMAND": "[1762620687.041][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND GetElementText {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.CA7906119F739C87FCB5A3BCA352BCA6.e.601\"\n}\n",
+            "RESPONSE": "[1762620687.049][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE GetElementText \" Off on Exchange\"\n"
         },
         {
-            "COMMAND": "[1762619786.811][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.571\"\n}\n",
-            "RESPONSE": "[1762619786.822][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
+            "COMMAND": "[1762620687.054][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com/\"\n}\n",
+            "RESPONSE": "[1762620689.369][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE Navigate\n"
         },
         {
-            "COMMAND": "[1762619786.828][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.547\"\n}\n",
-            "RESPONSE": "[1762619786.843][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 Pro (Desert Titanium, 512 GB)\"\n"
+            "COMMAND": "[1762620689.378][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
+            "RESPONSE": "[1762620689.414][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.964349AF8213B4D3CBE5C209662E9635.e.634\"\n}\n"
         },
         {
-            "COMMAND": "[1762619786.848][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.572\"\n}\n",
-            "RESPONSE": "[1762619786.859][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
+            "COMMAND": "[1762620689.436][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND ClearElement {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.964349AF8213B4D3CBE5C209662E9635.e.634\"\n}\n",
+            "RESPONSE": "[1762620689.468][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE ClearElement\n"
         },
         {
-            "COMMAND": "[1762619786.865][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.548\"\n}\n",
-            "RESPONSE": "[1762619786.878][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 (Ultramarine, 128 GB)\"\n"
+            "COMMAND": "[1762620689.471][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND TypeElement {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.964349AF8213B4D3CBE5C209662E9635.e.634\",\n   \"text\": \"Coffee Mug\",\n   \"value\": [ \"C\", \"o\", \"f\", \"f\", \"e\", \"e\", \" \", \"M\", \"u\", \"g\" ]\n}\n",
+            "RESPONSE": "[1762620689.600][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1762619786.886][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.573\"\n}\n",
-            "RESPONSE": "[1762619786.897][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
+            "COMMAND": "[1762620689.605][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND TypeElement {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.964349AF8213B4D3CBE5C209662E9635.e.634\",\n   \"text\": \"\u00ee\u20ac\u2021\",\n   \"value\": [ \"\u00ee\u20ac\u2021\" ]\n}\n",
+            "RESPONSE": "[1762620693.004][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE TypeElement\n"
         },
         {
-            "COMMAND": "[1762619786.974][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.549\"\n}\n",
-            "RESPONSE": "[1762619787.004][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 Pro Max (Black Titanium, 256 GB)\"\n"
+            "COMMAND": "[1762620697.040][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \".XqNaEv\"\n}\n",
+            "RESPONSE": "[1762620697.056][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.712\"\n}\n"
         },
         {
-            "COMMAND": "[1762619787.015][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.574\"\n}\n",
-            "RESPONSE": "[1762619787.026][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
+            "COMMAND": "[1762620697.074][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND IsElementEnabled {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.712\"\n}\n",
+            "RESPONSE": "[1762620697.085][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE IsElementEnabled true\n"
         },
         {
-            "COMMAND": "[1762619787.032][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.550\"\n}\n",
-            "RESPONSE": "[1762619787.058][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 Pro Max (Desert Titanium, 256 GB)\"\n"
+            "COMMAND": "[1762620697.087][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND ClickElement {\n   \"id\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.712\"\n}\n",
+            "RESPONSE": "[1762620697.211][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE ClickElement\n"
         },
         {
-            "COMMAND": "[1762619787.071][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.575\"\n}\n",
-            "RESPONSE": "[1762619787.141][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
+            "COMMAND": "[1762620700.219][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND FindElements {\n   \"using\": \"css selector\",\n   \"value\": \".s1Q9rs, .IRpwTa\"\n}\n",
+            "RESPONSE": "[1762620700.236][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE FindElements [  ]\n"
         },
         {
-            "COMMAND": "[1762619787.162][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.551\"\n}\n",
-            "RESPONSE": "[1762619787.204][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 (Teal, 128 GB)\"\n"
+            "COMMAND": "[1762620700.240][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class, '_2_R_DZ')]\"\n}\n",
+            "RESPONSE": "[1762620700.252][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE FindElements [  ]\n"
         },
         {
-            "COMMAND": "[1762619787.213][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.576\"\n}\n",
-            "RESPONSE": "[1762619787.224][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
-        },
-        {
-            "COMMAND": "[1762619787.232][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.552\"\n}\n",
-            "RESPONSE": "[1762619787.244][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 Pro (White Titanium, 128 GB)\"\n"
-        },
-        {
-            "COMMAND": "[1762619787.253][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.577\"\n}\n",
-            "RESPONSE": "[1762619787.264][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
-        },
-        {
-            "COMMAND": "[1762619787.272][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.553\"\n}\n",
-            "RESPONSE": "[1762619787.281][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 (Pink, 256 GB)\"\n"
-        },
-        {
-            "COMMAND": "[1762619787.290][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.578\"\n}\n",
-            "RESPONSE": "[1762619787.300][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
-        },
-        {
-            "COMMAND": "[1762619787.312][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.554\"\n}\n",
-            "RESPONSE": "[1762619787.327][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 Pro (Desert Titanium, 128 GB)\"\n"
-        },
-        {
-            "COMMAND": "[1762619787.334][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.579\"\n}\n",
-            "RESPONSE": "[1762619787.344][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
-        },
-        {
-            "COMMAND": "[1762619787.351][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.555\"\n}\n",
-            "RESPONSE": "[1762619787.362][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 Pro (Natural Titanium, 256 GB)\"\n"
-        },
-        {
-            "COMMAND": "[1762619787.369][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.580\"\n}\n",
-            "RESPONSE": "[1762619787.379][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
-        },
-        {
-            "COMMAND": "[1762619787.387][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.556\"\n}\n",
-            "RESPONSE": "[1762619787.397][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 (White, 128 GB)\"\n"
-        },
-        {
-            "COMMAND": "[1762619787.415][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.581\"\n}\n",
-            "RESPONSE": "[1762619787.427][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
-        },
-        {
-            "COMMAND": "[1762619787.435][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.557\"\n}\n",
-            "RESPONSE": "[1762619787.446][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 Pro Max (Natural Titanium, 256 GB)\"\n"
-        },
-        {
-            "COMMAND": "[1762619787.453][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.582\"\n}\n",
-            "RESPONSE": "[1762619787.465][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \" Off on Exchange\"\n"
-        },
-        {
-            "COMMAND": "[1762619787.472][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND GetElementText {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.CB8286115C7A740B9B1DFC24C74D3D19.e.558\"\n}\n",
-            "RESPONSE": "[1762619787.484][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE GetElementText \"Apple iPhone 16 Pro (Desert Titanium, 256 GB)\"\n"
-        },
-        {
-            "COMMAND": "[1762619787.489][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND Navigate {\n   \"url\": \"https://www.flipkart.com/\"\n}\n",
-            "RESPONSE": "[1762619790.968][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE Navigate\n"
-        },
-        {
-            "COMMAND": "[1762619790.978][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \"*[name='q']\"\n}\n",
-            "RESPONSE": "[1762619791.075][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.EC75C95206362B3D28E17CC9EC2FF81C.e.613\"\n}\n"
-        },
-        {
-            "COMMAND": "[1762619791.132][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND ClearElement {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.EC75C95206362B3D28E17CC9EC2FF81C.e.613\"\n}\n",
-            "RESPONSE": "[1762619791.211][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE ClearElement\n"
-        },
-        {
-            "COMMAND": "[1762619791.220][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND TypeElement {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.EC75C95206362B3D28E17CC9EC2FF81C.e.613\",\n   \"text\": \"Coffee Mug\",\n   \"value\": [ \"C\", \"o\", \"f\", \"f\", \"e\", \"e\", \" \", \"M\", \"u\", \"g\" ]\n}\n",
-            "RESPONSE": "[1762619791.413][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE TypeElement\n"
-        },
-        {
-            "COMMAND": "[1762619791.417][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND TypeElement {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.EC75C95206362B3D28E17CC9EC2FF81C.e.613\",\n   \"text\": \"\u00ee\u20ac\u2021\",\n   \"value\": [ \"\u00ee\u20ac\u2021\" ]\n}\n",
-            "RESPONSE": "[1762619794.091][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE TypeElement\n"
-        },
-        {
-            "COMMAND": "[1762619798.120][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND FindElement {\n   \"using\": \"css selector\",\n   \"value\": \".XqNaEv\"\n}\n",
-            "RESPONSE": "[1762619798.157][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE FindElement {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.704\"\n}\n"
-        },
-        {
-            "COMMAND": "[1762619798.185][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND IsElementEnabled {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.704\"\n}\n",
-            "RESPONSE": "[1762619798.201][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE IsElementEnabled true\n"
-        },
-        {
-            "COMMAND": "[1762619798.204][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND ClickElement {\n   \"id\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.704\"\n}\n",
-            "RESPONSE": "[1762619798.430][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE ClickElement\n"
-        },
-        {
-            "COMMAND": "[1762619801.440][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND FindElements {\n   \"using\": \"css selector\",\n   \"value\": \".s1Q9rs, .IRpwTa\"\n}\n",
-            "RESPONSE": "[1762619801.478][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE FindElements [  ]\n"
-        },
-        {
-            "COMMAND": "[1762619801.482][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND FindElements {\n   \"using\": \"xpath\",\n   \"value\": \"//span[contains(@class, '_2_R_DZ')]\"\n}\n",
-            "RESPONSE": "[1762619801.514][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE FindElements [  ]\n"
-        },
-        {
-            "COMMAND": "[1762619801.518][INFO]: [55566bee602a4007989e6e903e8065fb] COMMAND FindElements {\n   \"using\": \"css selector\",\n   \"value\": \"img[src*='jpeg'], img[src*='jpg']\"\n}\n",
-            "RESPONSE": "[1762619801.552][INFO]: [55566bee602a4007989e6e903e8065fb] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.731\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.701\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.732\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.733\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.734\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.735\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.736\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.737\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.738\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.739\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.740\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.741\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.742\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.743\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.744\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.745\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.746\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.747\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E1B4824B24B39DFAB403205B9594AD51.d.7B5299E4B68EA1081BA180F2A4CCAC49.e.748\"\n}, \"...\" ]\n"
+            "COMMAND": "[1762620700.256][INFO]: [9ca5982ab43ee238acf14eafcd617366] COMMAND FindElements {\n   \"using\": \"css selector\",\n   \"value\": \"img[src*='jpeg'], img[src*='jpg']\"\n}\n",
+            "RESPONSE": "[1762620700.269][INFO]: [9ca5982ab43ee238acf14eafcd617366] RESPONSE FindElements [ {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.745\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.743\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.746\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.747\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.748\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.749\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.750\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.751\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.752\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.753\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.754\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.755\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.756\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.757\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.758\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.759\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.760\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.761\"\n}, {\n   \"element-6066-11e4-a52e-4f735466cecf\": \"f.E9ED9833712B8E74CCB9D970B1426F7A.d.8EE7030BA1DCB672FE9A3637296D0845.e.762\"\n}, \"...\" ]\n"
         }
     ]
 }
