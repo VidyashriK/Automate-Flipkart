@@ -47,60 +47,45 @@ public class TestCases {
 
     // Test Case 2
     @Test
-    public void testCase02() throws InterruptedException {
-        System.out.println("Start Test case: testCase02");
-        System.out.println("Test Case 2 - Look for phones with certain discount");
+public void testCase02() throws InterruptedException {
+    System.out.println("Start Test case: testCase02");
+    System.out.println("Test Case 2 - Look for phones with certain discount");
 
-        // Open Flipkart and search for iPhone
-        w.openWebsite("https://www.flipkart.com/");
-        System.out.println("Typed iPhone into search box");
-        w.searchItem("iPhone");
-        Thread.sleep(4000);
+    w.openWebsite("https://www.flipkart.com/");
+    System.out.println("Typed iPhone into search box");
+    w.searchItem("iPhone");
 
-        // Wait for products to load
-        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-        wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(By.cssSelector("div.yKfJKb.row")));
+    WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+    wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(By.cssSelector("div.yKfJKb.row")));
 
-        // Get all product containers
-        List<WebElement> products = driver.findElements(By.cssSelector("div.yKfJKb.row"));
-        int found = 0;
+    List<WebElement> products = driver.findElements(By.cssSelector("div.yKfJKb.row"));
+    int found = 0;
 
-        for (WebElement product : products) {
-            try {
-                // Get product title
-                String title = product.findElement(By.cssSelector(".KzDlHZ")).getText();
-
-                // Get all offer/discount parts
-                List<WebElement> offerParts = product.findElements(By.cssSelector("div.yiggsN.O5Fpg8"));
-
-                if (!offerParts.isEmpty()) {
-                    // Join text from sibling elements like "Upto ₹41,400 Off on Exchange"
-                    StringBuilder offerText = new StringBuilder();
-                    for (WebElement part : offerParts) {
-                        offerText.append(part.getText().trim()).append(" ");
-                    }
-
-                    String discountFull = offerText.toString().trim();
-
-                    if (!discountFull.isEmpty()) {
-                        System.out.println(title + " - " + discountFull);
-                        found++;
-                    }
+    for (WebElement product : products) {
+        try {
+            // ✅ Updated: real discount selector
+            List<WebElement> discounts = product.findElements(By.cssSelector("div.UkUFwK span"));
+            for (WebElement dis : discounts) {
+                String discountText = dis.getText().trim();
+                if (discountText.matches(".*\\d+%\\s*off.*")) {  // check for "20% off" pattern
+                    found++;
+                    break;
                 }
-            } catch (Exception ignored) {
-                // Safely skip any missing product data
             }
-        }
-
-        // Validation message
-        if (found == 0) {
-            System.out.println("Violation: No numeric discounts found for listed products!");
-        } else {
-            System.out.println("Got discounts for the phones");
-        }
-
-        System.out.println("End Test case: testCase02");
+        } catch (Exception ignored) {}
     }
+
+    if (found == 0) {
+        System.out.println("Violation: No numeric discounts found for listed products!");
+    } else {
+        System.out.println("Got discounts for the phones");
+    }
+
+    System.out.println("End Test case: testCase02");
+}
+
+
+    
 
     // Test Case 3
     @Test
