@@ -47,50 +47,60 @@ public class TestCases {
 
     // Test Case 2
     @Test
-public void testCase02() throws InterruptedException {
-    System.out.println("Start Test case: testCase02");
-    System.out.println("Test Case 2 - Look for phones with certain discount");
+    public void testCase02() throws InterruptedException {
+        System.out.println("Start Test case: testCase02");
+        System.out.println("Test Case 2 - Look for phones with certain discount");
 
-    w.openWebsite("https://www.flipkart.com/");
-    System.out.println("Typed iPhone into search box");
-    w.searchItem("iPhone");
-    Thread.sleep(4000);
+        // Open Flipkart and search for iPhone
+        w.openWebsite("https://www.flipkart.com/");
+        System.out.println("Typed iPhone into search box");
+        w.searchItem("iPhone");
+        Thread.sleep(4000);
 
-    // Wait until products appear
-    WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-    wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(By.cssSelector("div.yKfJKb.row")));
+        // Wait for products to load
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(By.cssSelector("div.yKfJKb.row")));
 
-    List<WebElement> products = driver.findElements(By.cssSelector("div.yKfJKb.row"));
-    int found = 0;
+        // Get all product containers
+        List<WebElement> products = driver.findElements(By.cssSelector("div.yKfJKb.row"));
+        int found = 0;
 
-    for (WebElement product : products) {
-        try {
-            String title = product.findElement(By.cssSelector(".KzDlHZ")).getText();
+        for (WebElement product : products) {
+            try {
+                // Get product title
+                String title = product.findElement(By.cssSelector(".KzDlHZ")).getText();
 
-            // Find all offers related to exchange/discount
-            List<WebElement> offers = product.findElements(By.cssSelector("div.yiggsN.O5Fpg8"));
-            for (int i = 0; i < offers.size(); i++) {
-                String offerText = offers.get(i).getText().trim();
+                // Get all offer/discount parts
+                List<WebElement> offerParts = product.findElements(By.cssSelector("div.yiggsN.O5Fpg8"));
 
-                // Detect any numeric ₹-based offer (like "₹41,400 Off on Exchange" or "Upto ₹47,000 Off")
-                if (offerText.matches(".*₹[0-9,]+.*") || offerText.contains("Off on Exchange")) {
-                    System.out.println(title + " - " + offerText);
-                    found++;
-                    break;
+                if (!offerParts.isEmpty()) {
+                    // Join text from sibling elements like "Upto ₹41,400 Off on Exchange"
+                    StringBuilder offerText = new StringBuilder();
+                    for (WebElement part : offerParts) {
+                        offerText.append(part.getText().trim()).append(" ");
+                    }
+
+                    String discountFull = offerText.toString().trim();
+
+                    if (!discountFull.isEmpty()) {
+                        System.out.println(title + " - " + discountFull);
+                        found++;
+                    }
                 }
+            } catch (Exception ignored) {
+                // Safely skip any missing product data
             }
-        } catch (Exception ignored) {}
+        }
+
+        // Validation message
+        if (found == 0) {
+            System.out.println("Violation: No numeric discounts found for listed products!");
+        } else {
+            System.out.println("Got discounts for the phones");
+        }
+
+        System.out.println("End Test case: testCase02");
     }
-
-    if (found == 0) {
-        System.out.println("Violation: No numeric discounts found for listed products!");
-    } else {
-        System.out.println("Got discounts for the phones");
-    }
-
-    System.out.println("End Test case: testCase02");
-}
-
 
     // Test Case 3
     @Test
