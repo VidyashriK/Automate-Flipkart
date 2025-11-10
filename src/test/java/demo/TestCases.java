@@ -63,11 +63,13 @@ public void testCase02() throws InterruptedException {
 
     for (WebElement product : products) {
         try {
-            // ✅ Updated: real discount selector
-            List<WebElement> discounts = product.findElements(By.cssSelector("div.UkUFwK span"));
+            // ✅ Try multiple possible discount locators
+            List<WebElement> discounts = product.findElements(By.cssSelector("div.UkUFwK span, div._3Ay6Sb span, div._3I9_wc, div._2p6lqe span"));
+
             for (WebElement dis : discounts) {
                 String discountText = dis.getText().trim();
-                if (discountText.matches(".*\\d+%\\s*off.*")) {  // check for "20% off" pattern
+                if (discountText.matches(".*\\d+%\\s*off.*") || discountText.matches(".*₹.*off.*")) {
+                    System.out.println(discountText);
                     found++;
                     break;
                 }
@@ -83,6 +85,7 @@ public void testCase02() throws InterruptedException {
 
     System.out.println("End Test case: testCase02");
 }
+
 
 
     
