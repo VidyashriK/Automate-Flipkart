@@ -17,6 +17,7 @@ import java.util.List;
 import java.util.logging.Level;
 import demo.wrappers.Wrappers;
 
+
 public class TestCases {
     ChromeDriver driver;
     Wrappers w = new Wrappers();
@@ -48,47 +49,39 @@ public class TestCases {
     // Test Case 2
     @Test
 public void testCase02() throws InterruptedException {
-    System.out.println("Start Test case: testCase02");
-    System.out.println("Test Case 2 - Look for phones with certain discount");
-
+    // Open Flipkart and search for 'iPhone'
     w.openWebsite("https://www.flipkart.com/");
-    System.out.println("Typed iPhone into search box");
     w.searchItem("iPhone");
 
-    WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-    wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(By.cssSelector("div.yKfJKb.row")));
+    // Wait for product container to be visible
+    w.waitForElement(By.cssSelector("div.yKfJKb.row"));
 
+    // Get all product containers
     List<WebElement> products = driver.findElements(By.cssSelector("div.yKfJKb.row"));
-    int found = 0;
 
     for (WebElement product : products) {
-        try {
-            // ✅ Try multiple possible discount locators
-            List<WebElement> discounts = product.findElements(By.cssSelector("div.UkUFwK span, div._3Ay6Sb span, div._3I9_wc, div._2p6lqe span"));
+        // Title wrapper
+        List<WebElement> titleElems = product.findElements(By.cssSelector("div.KzDlHZ"));
+        String title = titleElems.size() > 0 ? titleElems.get(0).getText().trim() : "No Title";
 
-            for (WebElement dis : discounts) {
-                String discountText = dis.getText().trim();
-                if (discountText.matches(".*\\d+%\\s*off.*") || discountText.matches(".*₹.*off.*")) {
-                    System.out.println(discountText);
-                    found++;
-                    break;
-                }
+        // Discount wrapper - covers common classes for percent discounts
+        List<WebElement> discountElems = product.findElements(By.cssSelector("div._3Ay6Sb span, div.cN1yYO, div._2p6lqe span"));
+        String discountText = "";
+        double discountValue = 0;
+        for (WebElement de : discountElems) {
+            discountText = de.getText().trim();
+            if (discountText.matches(".*\\d+%.*")) {
+                discountValue = w.extractNumeric(discountText); // Should extract numeric percentage value
+                break;
             }
-        } catch (Exception ignored) {}
-    }
+        }
 
-    if (found == 0) {
-        System.out.println("Violation: No numeric discounts found for listed products!");
-    } else {
-        System.out.println("Got discounts for the phones");
+        // Print info only for items with >17% discount
+        if (discountValue > 17) {
+            System.out.println(title + " : " + discountText);
+        }
     }
-
-    System.out.println("End Test case: testCase02");
 }
-
-
-
-    
 
     // Test Case 3
     @Test
