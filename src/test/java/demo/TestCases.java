@@ -1,5 +1,6 @@
 package demo;
 
+import java.time.Duration;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
@@ -7,6 +8,8 @@ import org.openqa.selenium.chrome.ChromeDriverService;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.logging.LogType;
 import org.openqa.selenium.logging.LoggingPreferences;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
@@ -53,6 +56,10 @@ public void testCase02() throws InterruptedException {
     w.searchItem("iPhone");
     Thread.sleep(4000);
 
+    // Wait until products appear
+    WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+    wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(By.cssSelector("div.yKfJKb.row")));
+
     List<WebElement> products = driver.findElements(By.cssSelector("div.yKfJKb.row"));
     int found = 0;
 
@@ -60,23 +67,19 @@ public void testCase02() throws InterruptedException {
         try {
             String title = product.findElement(By.cssSelector(".KzDlHZ")).getText();
 
-            // Get all offer-related divs
-            List<WebElement> offerDivs = product.findElements(By.cssSelector("div.yiggsN.O5Fpg8"));
-            for (int i = 0; i < offerDivs.size() - 1; i++) {
-                String current = offerDivs.get(i).getText().trim();
-                String next = offerDivs.get(i + 1).getText().trim();
+            // Find all offers related to exchange/discount
+            List<WebElement> offers = product.findElements(By.cssSelector("div.yiggsN.O5Fpg8"));
+            for (int i = 0; i < offers.size(); i++) {
+                String offerText = offers.get(i).getText().trim();
 
-                // Check if they form a valid offer pair
-                if (current.contains("₹") && next.contains("Off")) {
-                    System.out.println(title + " - " + current + " " + next);
+                // Detect any numeric ₹-based offer (like "₹41,400 Off on Exchange" or "Upto ₹47,000 Off")
+                if (offerText.matches(".*₹[0-9,]+.*") || offerText.contains("Off on Exchange")) {
+                    System.out.println(title + " - " + offerText);
                     found++;
                     break;
                 }
             }
-
-        } catch (Exception e) {
-            // ignore missing elements
-        }
+        } catch (Exception ignored) {}
     }
 
     if (found == 0) {
