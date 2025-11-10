@@ -44,34 +44,54 @@ public class TestCases {
 
     // Test Case 2
     @Test
-    public void testCase02() throws InterruptedException {
-        System.out.println("Start Test case: testCase02");
-        System.out.println("Test Case 2 - Look for phones with certain discount");
-        w.openWebsite("https://www.flipkart.com/");
-        System.out.println("Typed iPhone into search box");
-        w.searchItem("iPhone");
-        Thread.sleep(3000);
+public void testCase02() throws InterruptedException {
+    System.out.println("Start Test case: testCase02");
+    System.out.println("Test Case 2 - Look for phones with certain discount");
 
-        List<WebElement> titles = driver.findElements(By.cssSelector(".KzDlHZ"));
-List<WebElement> discounts = driver.findElements(By.cssSelector(".yiggsN.O5Fpg8"));
+    w.openWebsite("https://www.flipkart.com/");
+    System.out.println("Typed iPhone into search box");
+    w.searchItem("iPhone");
+    Thread.sleep(4000);
 
-int found = 0;
-for (int i = 0; i < discounts.size(); i++) {
-    String discountText = discounts.get(i).getText();
-    double discountValue = w.extractNumeric(discountText);
-    if (discountValue > 0) {
-        String title = (i < titles.size()) ? titles.get(i).getText() : "N/A";
-        System.out.println(title + " - " + discountText);
-        found++;
+    List<WebElement> products = driver.findElements(By.cssSelector("div.yKfJKb.row"));
+    int found = 0;
+
+    for (WebElement product : products) {
+        try {
+            String title = product.findElement(By.cssSelector(".KzDlHZ")).getText();
+
+            // Find all text blocks inside the product that mention "Off"
+            List<WebElement> offers = product.findElements(By.xpath(".//*[contains(text(),'Off')]"));
+
+            for (WebElement offer : offers) {
+                String offerText = offer.getText().trim();
+
+                // Accept either ₹-based or %-based offers
+                if (offerText.contains("₹") || offerText.contains("%")) {
+                    double discountValue = w.extractNumeric(offerText);
+                    if (discountValue > 0) {
+                        System.out.println(title + " - " + offerText);
+                        found++;
+                        break; // Stop after first valid offer per product
+                    }
+                }
+            }
+
+        } catch (Exception e) {
+            continue;
+        }
     }
-}
 
-if (found == 0) {
-    System.out.println("Violation: No numeric discounts found for listed products!");
-}
+    if (found == 0) {
+        System.out.println("Violation: No numeric discounts found for listed products!");
+    } else {
         System.out.println("Got discounts for the phones");
-        System.out.println("End Test case: testCase02");
     }
+
+    System.out.println("End Test case: testCase02");
+}
+
+
 
     // Test Case 3
     @Test
