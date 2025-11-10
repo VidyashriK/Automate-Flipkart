@@ -48,40 +48,44 @@ public void testCase02() throws InterruptedException {
     System.out.println("Start Test case: testCase02");
     System.out.println("Test Case 2 - Look for phones with certain discount");
 
+    // Open Flipkart and search for iPhone
     w.openWebsite("https://www.flipkart.com/");
     System.out.println("Typed iPhone into search box");
     w.searchItem("iPhone");
     Thread.sleep(4000);
 
+    // Find all product containers
     List<WebElement> products = driver.findElements(By.cssSelector("div.yKfJKb.row"));
     int found = 0;
 
+    // Loop through each product
     for (WebElement product : products) {
         try {
             String title = product.findElement(By.cssSelector(".KzDlHZ")).getText();
 
-            // Find all text blocks inside the product that mention "Off"
+            // Find all offer elements containing 'Off'
             List<WebElement> offers = product.findElements(By.xpath(".//*[contains(text(),'Off')]"));
 
             for (WebElement offer : offers) {
                 String offerText = offer.getText().trim();
 
-                // Accept either ₹-based or %-based offers
+                // Accept both ₹ and % based offers
                 if (offerText.contains("₹") || offerText.contains("%")) {
                     double discountValue = w.extractNumeric(offerText);
                     if (discountValue > 0) {
                         System.out.println(title + " - " + offerText);
                         found++;
-                        break; // Stop after first valid offer per product
+                        break; // stop checking once we found one valid offer
                     }
                 }
             }
 
         } catch (Exception e) {
-            continue;
+            // ignore missing element errors for products
         }
     }
 
+    // Validation
     if (found == 0) {
         System.out.println("Violation: No numeric discounts found for listed products!");
     } else {
@@ -90,6 +94,7 @@ public void testCase02() throws InterruptedException {
 
     System.out.println("End Test case: testCase02");
 }
+
 
 
 
