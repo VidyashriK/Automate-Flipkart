@@ -48,44 +48,37 @@ public void testCase02() throws InterruptedException {
     System.out.println("Start Test case: testCase02");
     System.out.println("Test Case 2 - Look for phones with certain discount");
 
-    // Step 1: Open Flipkart and search for iPhone
     w.openWebsite("https://www.flipkart.com/");
     System.out.println("Typed iPhone into search box");
     w.searchItem("iPhone");
     Thread.sleep(4000);
 
-    // Step 2: Find all product containers
     List<WebElement> products = driver.findElements(By.cssSelector("div.yKfJKb.row"));
     int found = 0;
 
-    // Step 3: Loop through each product card
     for (WebElement product : products) {
         try {
             String title = product.findElement(By.cssSelector(".KzDlHZ")).getText();
 
-            // Look for any text containing 'Off' (e.g., "Upto ₹41,400 Off on Exchange", "10% off")
-            List<WebElement> offerElements = product.findElements(By.xpath(".//*[contains(text(),'Off')]"));
+            // Get all offer-related divs
+            List<WebElement> offerDivs = product.findElements(By.cssSelector("div.yiggsN.O5Fpg8"));
+            for (int i = 0; i < offerDivs.size() - 1; i++) {
+                String current = offerDivs.get(i).getText().trim();
+                String next = offerDivs.get(i + 1).getText().trim();
 
-            for (WebElement offer : offerElements) {
-                String offerText = offer.getText().trim();
-
-                // Accept both ₹ and % offers
-                if (offerText.contains("₹") || offerText.contains("%")) {
-                    double discountValue = w.extractNumeric(offerText);
-                    if (discountValue > 0) {
-                        System.out.println(title + " - " + offerText);
-                        found++;
-                        break; // Stop checking further offers in this product
-                    }
+                // Check if they form a valid offer pair
+                if (current.contains("₹") && next.contains("Off")) {
+                    System.out.println(title + " - " + current + " " + next);
+                    found++;
+                    break;
                 }
             }
 
         } catch (Exception e) {
-            // Skip if any element is missing
+            // ignore missing elements
         }
     }
 
-    // Step 4: Validate if discounts were found
     if (found == 0) {
         System.out.println("Violation: No numeric discounts found for listed products!");
     } else {
@@ -94,9 +87,6 @@ public void testCase02() throws InterruptedException {
 
     System.out.println("End Test case: testCase02");
 }
-
-
-
 
 
     // Test Case 3
